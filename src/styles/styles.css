@@ -276,7 +276,9 @@ a { color: inherit; }
 
 .wordmark {
   font-family: var(--type-wordmark-font-family);
-  font-size: clamp(var(--font-size-4xl), 14vw, var(--type-wordmark-font-size));
+  /* Scale with the hero column, not the viewport: "Taxonomy" is about 4.3em
+     wide, so 20cqi keeps it inside the column at every width. */
+  font-size: clamp(var(--font-size-4xl), 20cqi, var(--type-wordmark-font-size));
   font-weight: var(--type-wordmark-font-weight);
   letter-spacing: var(--type-wordmark-letter-spacing);
   line-height: var(--type-wordmark-line-height);
@@ -312,7 +314,7 @@ body::after {
 /* 07. Components ---------------------------------------------------------- */
 
 /* Hero */
-.hero { display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-7); }
+.hero { container-type: inline-size; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-7); }
 .hero .deck { max-width: 32ch; }
 @media (min-width: 64rem) { .hero { min-height: 32rem; } }
 
