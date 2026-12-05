@@ -13,7 +13,7 @@ export default function OpenCall() {
 
       <PageHero
         media={
-          <Plate ink="violet">
+          <Plate ink="violet" className="cover">
 
             <ImageSlot
               image={{ src: '/img/bats.webp', alt: "Riso-printed bats flying in front of the moon at night" }}

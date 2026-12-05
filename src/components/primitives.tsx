@@ -77,8 +77,8 @@ export function ImageSlot({ image, placeholder }: { image?: Media; placeholder: 
 }
 
 /** Ink-tinted frame. `cover` makes an image fill the whole plate, edge to edge. */
-export function Plate({ ink, cover, children }: { ink: Ink; cover?: boolean; children: ReactNode }) {
-  return <div className={`plate plate--${ink}${cover ? ' plate--cover' : ''}`}>{children}</div>;
+export function Plate({ ink, cover, children, className }: { ink: Ink; cover?: boolean; children: ReactNode; className: string }) {
+  return <div className={`${className} plate plate--${ink}${cover ? ' plate--cover' : ''}`}>{children}</div>;
 }
 
 interface MetaItem {

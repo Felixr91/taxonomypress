@@ -13,7 +13,7 @@ export default function Submit() {
 
       <PageHero
         media={
-          <Plate ink="turquoise">
+          <Plate ink="turquoise" className="cover">
             <ImageSlot
               image={{ src: '/img/warbler.webp', alt: "Riso-printed bats flying in front of the moon at night" }}
               placeholder="Open call image"

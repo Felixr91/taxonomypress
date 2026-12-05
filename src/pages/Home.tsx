@@ -34,7 +34,7 @@ export default function Home() {
           </p>
         </div>
         <div className="cell cell--flush span-md-2 span-lg-4">
-          <Plate ink="paprika">
+          <Plate className="contain" ink="paprika">
             <img src="/img/iris.webp" alt="" width={744} height={1200} />
           </Plate>
         </div>

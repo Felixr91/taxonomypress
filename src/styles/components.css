@@ -71,10 +71,15 @@
   width: 100%;
   height: 100%;
 }
-.plate img {
+.plate.contain img {
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+.plate.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* ---------- media-video ----------
