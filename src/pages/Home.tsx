@@ -1,4 +1,4 @@
-import { DownloadCard, ProjectCard } from '../components/cards';
+import { ProjectCard } from '../components/cards';
 import { cardSpan } from '../components/grid';
 import { InkStrip } from '../components/InkStrip';
 import { LinkButton } from '../components/links';
@@ -6,7 +6,6 @@ import { MediaSlot, Overprint, PageMeta, Plate } from '../components/primitives'
 import { CtaSection } from '../components/sections';
 import { inks } from '../data/inks';
 import { subscription } from '../data/issues';
-import { printables } from '../data/printables';
 import { projects } from '../data/projects';
 import { links } from '../data/site';
 
@@ -105,7 +104,7 @@ export default function Home() {
       </section>
 
       {/* ===== Free printables ===== */}
-      <CtaSection
+      {/* <CtaSection
         id="printables"
         kicker="§ 04 / Free printables"
         title="Print it at home"
@@ -115,7 +114,7 @@ export default function Home() {
         ))}
       >
         <p className="body">Free PDFs to download and print on your own printer. Letter size, black and white friendly.</p>
-      </CtaSection>
+      </CtaSection> */}
 
       {/* ===== Open call ===== */}
       <CtaSection

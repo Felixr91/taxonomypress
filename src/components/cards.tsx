@@ -33,7 +33,7 @@ export function SubscriptionFeature({ subscription }: { subscription: Subscripti
       <div className="cell cell--loose span-md-6 span-lg-6">
         <div className="stack">
           <p className="label label--muted">{subscription.kicker}</p>
-          <h3 className="issue-card__title">{subscription.title}</h3>
+          <h2 className="issue-card__title">{subscription.title}</h2>
           <p>{subscription.blurb}</p>
           <p className="issue-card__price label">{subscription.price}</p>
           <a className="issue-card__link label" href={subscription.shop.url}>

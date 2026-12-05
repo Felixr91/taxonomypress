@@ -1,10 +1,8 @@
-import { IssueCard, SpeciesRail, SubscriptionFeature } from '../components/cards';
+import { IssueCard, SubscriptionFeature } from '../components/cards';
 import { MediaSlot, MetaRow, PageMeta } from '../components/primitives';
 import { PageHero } from '../components/sections';
-import FieldNotes from '../content/FieldNotes';
 import { issues, subscription } from '../data/issues';
 import { links } from '../data/site';
-import { birds, flowers } from '../data/species';
 
 export default function FloralObserver() {
   return (
@@ -36,12 +34,13 @@ export default function FloralObserver() {
         items={[
           { term: 'Format', value: 'Riso-printed newspaper' },
           { term: 'Published', value: 'Quarterly, one per season' },
-          { term: 'Inside', value: 'Essays, comics, recipes & puzzles' },
+          { term: 'Inside', value: 'Essays, comics, recipes, puzzles & much more' },
         ]}
       />
 
       {/* ===== Issues & subscriptions ===== */}
       <section aria-labelledby="issues-title" id="issues">
+      <SubscriptionFeature subscription={subscription} />
         <div className="grid">
           <div className="cell cell--loose span-md-6 span-lg-3">
             <h2 id="issues-title" className="deck">
@@ -50,9 +49,6 @@ export default function FloralObserver() {
           </div>
           <div className="cell cell--loose span-md-6 span-lg-9">
             <p>
-              Each season gets its own issue. Pick up a single copy or subscribe for the whole year.
-              <br />
-              <br />
               Browse everything on the <a href={links.floralObserverShop}>Floral Observer shop page</a>.
             </p>
           </div>
@@ -66,18 +62,18 @@ export default function FloralObserver() {
           ))}
         </ul>
 
-        <SubscriptionFeature subscription={subscription} />
+
       </section>
 
       {/* ===== Species rail + field notes ===== */}
-      <div className="grid">
+      {/* <div className="grid">
         <aside className="cell span-md-6 span-lg-3" aria-labelledby="index-title">
           <SpeciesRail flowers={flowers} birds={birds} />
         </aside>
         <div className="cell cell--loose span-md-6 span-lg-9">
           <FieldNotes />
         </div>
-      </div>
+      </div> */}
     </article>
   );
 }
