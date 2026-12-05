@@ -7,7 +7,7 @@ import type { Project } from './types';
 export const projects: Project[] = [
   {
     id: 'soup', title: 'Soup Library', details: 'Format / size', inks: 'Inks', ink: 'violet', placeholder: 'Soup image', image: {
-      src: '/img/soupbook.jpg',
+      src: '/img/soupbook.webp',
       alt: 'string',
       width: 200,
       height: 200,
@@ -15,7 +15,7 @@ export const projects: Project[] = [
   },
   {
     id: 'tomato', title: 'Tomato Diary', details: 'Format / size', inks: 'Inks', ink: 'paprika', placeholder: 'Tomato image', image: {
-      src: '/img/tomatobook.jpg',
+      src: '/img/tomatobook.webp',
       alt: 'string',
       width: 200,
       height: 200,
@@ -31,7 +31,7 @@ export const projects: Project[] = [
     ink: 'cornflower',
     placeholder: 'Anthology image',
     image: {
-      src: '/img/CrossPolination.jpeg',
+      src: '/img/CrossPolination.webp',
       alt: 'string',
       width: 200,
       height: 200,

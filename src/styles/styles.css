@@ -473,7 +473,7 @@ body::after {
 }
 @media (prefers-reduced-motion: reduce) {
   .video-bg video { display: none; }
-  .video-bg { background: url("../img/floral-observer-poster.jpg") center / cover; }
+  .video-bg { background: url("/img/floral-observer-poster.webp") center / cover; }
 }
 
 /* =========================================================

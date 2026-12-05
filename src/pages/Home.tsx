@@ -36,7 +36,7 @@ export default function Home() {
         </div>
         <div className="cell cell--flush span-md-2 span-lg-4">
           <Plate ink="paprika">
-            <img src="/img/iris.png" alt="" width={400} height={480} />
+            <img src="/img/iris.webp" alt="" width={744} height={1200} />
           </Plate>
         </div>
       </section>
@@ -45,7 +45,7 @@ export default function Home() {
       <CtaSection
         kicker="§ 01 / Newsletter"
         title="Notes from the studio"
-        image={{ src: '/img/moth.png', alt: '', width: 200, height: 200 }}
+        image={{ src: '/img/moth.webp', alt: '', width: 400, height: 279 }}
         action={<LinkButton href={links.substack}>Read on Substack</LinkButton>}
       >
         <p className="body">
@@ -58,9 +58,9 @@ export default function Home() {
       <section className="grid" aria-labelledby="observer-title">
         <div className="cell cell--flush span-md-3 span-lg-5">
           <Plate ink="cornflower">
-            {/* Swap for an image with: media={{ src: '/img/moth.png', alt: '' }} */}
+            {/* Swap for an image with: media={{ src: '/img/moth.webp', alt: '' }} */}
             <MediaSlot
-              media={{ type: 'video', src: '/img/floralobserverspring2026.mov', poster: '/img/floralobserverspring2026.mov' }}
+              media={{ type: 'video', src: '/img/floralobserverspring2026.mp4', poster: '/img/floralobserverspring2026.webp' }}
             />
           </Plate>
         </div>
@@ -88,7 +88,7 @@ export default function Home() {
         <CtaSection
           kicker="§ 03 / Projects"
           title="Projects & Publications"
-          image={{ src: '/img/hawkflying.png', alt: '', width: 200, height: 200 }}
+          image={{ src: '/img/hawkflying.webp', alt: '', width: 400, height: 277 }}
           action={<LinkButton href={links.shop}>Shop</LinkButton>}
         >
           <p className="body">
@@ -109,7 +109,7 @@ export default function Home() {
         id="printables"
         kicker="§ 04 / Free printables"
         title="Print it at home"
-        image={{ src: '/img/goldfinch.png', alt: 'finch', width: 200, height: 200 }}
+        image={{ src: '/img/goldfinch.webp', alt: 'finch', width: 400, height: 390 }}
         cards={printables.map((p, i) => (
           <DownloadCard key={p.id} printable={p} span={cardSpan(i, printables.length, { md: 2, lg: 3 })} />
         ))}
@@ -121,7 +121,7 @@ export default function Home() {
       <CtaSection
         kicker="§ 05 / Open call"
         title="Make a book with us"
-        image={{ src: '/img/butterflysolo.png', alt: 'butterfly', width: 100, height: 100 }}
+        image={{ src: '/img/butterflysolo.webp', alt: 'butterfly', width: 280, height: 400 }}
         action={<LinkButton href="/open-call">See the open call</LinkButton>}
       >
         <p className="body">
@@ -134,7 +134,7 @@ export default function Home() {
       <CtaSection
         kicker="§ 06 / Submit"
         title="Write for the Floral Observer"
-        image={{ src: '/img/toad.png', alt: 'toad', width: 100, height: 100 }}
+        image={{ src: '/img/toad.webp', alt: 'toad', width: 400, height: 302 }}
         action={<LinkButton href="/submit">How to submit</LinkButton>}
       >
         <p className="body">

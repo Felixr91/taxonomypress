@@ -18,7 +18,7 @@ export default function FloralObserver() {
         media={
           <div className="video-bg">
             <MediaSlot
-              media={{ type: 'video', src: '/img/floral-observer.mp4', poster: '/img/floral-observer-poster.jpg' }}
+              media={{ type: 'video', src: '/img/floral-observer.mp4', poster: '/img/floral-observer-poster.webp' }}
             />
           </div>
         }

@@ -1,7 +1,6 @@
 import { ImageSlot, MetaRow, PageMeta, Plate } from '../components/primitives';
 import { PageHero } from '../components/sections';
 import { links } from '../data/site';
-import warbler from '../../public/img/warbler.png';
 
 /* EDITOR: fill in the meta values and guideline text below. */
 export default function Submit() {
@@ -16,7 +15,7 @@ export default function Submit() {
         media={
           <Plate ink="turquoise">
             <ImageSlot
-              image={{ src: warbler, alt: "Riso-printed bats flying in front of the moon at night" }}
+              image={{ src: '/img/warbler.webp', alt: "Riso-printed bats flying in front of the moon at night" }}
               placeholder="Open call image"
             />
           </Plate>

@@ -21,7 +21,7 @@ export const issues: Issue[] = [
     blurb: 'Hawk watching, mushroom foraging, seed scattering, and getting the garden ready for the cold.',
     ink: 'paprika',
     image: {
-      src: '/img/floralobserverfall2026cropped.jpg',
+      src: '/img/floralobserverfall2026cropped.webp',
       alt: 'Cover of the Fall Floral Observer, Collaborative Navigation',
     },
     placeholder: 'Fall cover',
@@ -58,7 +58,7 @@ export const subscription: Subscription = {
   blurb: 'All four 2027 seasonal issues, mailed to your door with printed extras tucked inside.',
   price: '$60.00 for the year',
   shop: { url: 'https://shop.taxonomypress.com/product/floral-observer-subscription-2027', label: 'Subscribe for 2027' },
-  image: { src: '/img/floralobservermain1.jpg', alt: 'Issues of the Floral Observer newspaper' },
+  image: { src: '/img/floralobservermain1.webp', alt: 'Issues of the Floral Observer newspaper' },
   placeholder: 'Subscription image',
   // note: 'Earlier editions and the 2026 subscription are sold out.',
 };
